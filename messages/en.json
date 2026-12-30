@@ -1,0 +1,287 @@
+{
+  "Metadata": {
+    "title": "Fabio Niglio — Senior Software Engineer",
+    "description": "Freelance senior software engineer in Berlin. I design and ship web platforms, integrations, Salesforce systems, and AI workflows for companies that need production-ready software."
+  },
+  "Nav": {
+    "work": "Work",
+    "services": "Services",
+    "about": "About",
+    "experience": "Experience",
+    "skills": "Skills",
+    "contact": "Contact",
+    "menu": "Open menu",
+    "close": "Close menu",
+    "language": "Language",
+    "theme": "Toggle color theme"
+  },
+  "Hero": {
+    "eyebrow": "Freelance · Berlin · EN / PT / DE",
+    "title": "Software that holds up in production.",
+    "lead": "I am Fabio Niglio, a senior software engineer. I help companies design, build, and ship web platforms, backend systems, CRM integrations, and AI workflows.",
+    "primaryCta": "Start a project",
+    "secondaryCta": "View selected work",
+    "availability": "Available for freelance engagements"
+  },
+  "Services": {
+    "eyebrow": "Services",
+    "title": "Where I can help",
+    "lead": "Clear scope, reliable delivery, and systems your team can operate after launch.",
+    "items": {
+      "products": {
+        "title": "Product engineering",
+        "body": "Full-stack web applications with React, Angular, Node.js, and TypeScript — from architecture to production."
+      },
+      "integrations": {
+        "title": "Integrations and CRM",
+        "body": "Salesforce, HubSpot, WhatsApp, and internal systems connected with APIs, events, and maintainable automation."
+      },
+      "ai": {
+        "title": "AI workflows",
+        "body": "Practical AI features and automations with OpenAI, voice, n8n, and human review where it matters."
+      },
+      "commerce": {
+        "title": "Commerce platforms",
+        "body": "Shopify storefronts, B2B ordering flows, and operational tools that support sales and fulfillment."
+      }
+    }
+  },
+  "Work": {
+    "eyebrow": "Selected work",
+    "title": "Recent client projects",
+    "lead": "A selection of platforms, integrations, and operational systems delivered for companies and public institutions.",
+    "viewCase": "View case",
+    "back": "Back to work",
+    "problem": "Challenge",
+    "approach": "Approach",
+    "outcome": "Outcome",
+    "stack": "Stack",
+    "cases": {
+      "archive-research": {
+        "title": "Provenance research and public OCR access",
+        "client": "Brandenburgisches Landeshauptarchiv",
+        "summary": "Research tools that help archivists reconstruct ownership histories and let the public search digitized records.",
+        "problem": "Researchers depended on manual, record-by-record lookup. Historical spellings were inconsistent, and digitized documents were hard to search.",
+        "approach": "I built a provenance platform with an interactive relationship graph, fuzzy search with PostgreSQL, and a public document viewer that keeps scans and OCR text in view together.",
+        "outcome": "Archivists can follow indirect connections across records, and visitors can search OCR text and jump between matching pages."
+      },
+      "health-platform": {
+        "title": "B2B health ordering platform",
+        "client": "DNA via Resolv",
+        "summary": "A backend and storefront that connect dermatology clinics with distributors, including WhatsApp ordering support.",
+        "problem": "Clinics needed a faster way to order products, calculate freight, and route orders without a heavy login flow.",
+        "approach": "I designed the MySQL model and NestJS APIs on Azure, connected a React storefront, and supported multi-environment CI/CD.",
+        "outcome": "Clinics can create carts without login, freight is calculated dynamically, and orders route automatically to distributors."
+      },
+      "silverfriend": {
+        "title": "AI matchmaking for live events",
+        "client": "SilverFriend",
+        "summary": "A full-stack platform that matches event participants through forms and voice conversations.",
+        "problem": "The team needed onboarding, matching, CRM tracking, and voice interaction in one product flow.",
+        "approach": "I delivered the React and Node.js application, integrated Bland.ai voice, HubSpot CRM, n8n automations, and GA4 tracking.",
+        "outcome": "Participants can complete onboarding and matching in one flow, while the team can track engagement and conversion."
+      },
+      "la-moda-me": {
+        "title": "Shopify storefront and ad automation",
+        "client": "La Moda Me",
+        "summary": "A Berlin fashion storefront, plus an automation that drafts ad creatives, captions, and hashtags.",
+        "problem": "The brand needed a store that matched its identity and a faster way to produce campaign assets.",
+        "approach": "I customized the Shopify theme, collections, and checkout, then built a Telegram and n8n workflow around the OpenAI API.",
+        "outcome": "The store launched with a clearer shopping experience, and the marketing team spent less time on repetitive ad production."
+      },
+      "membership-pricing": {
+        "title": "Membership quota pricing engine",
+        "client": "NIVVOS for ACAP",
+        "summary": "A custom Salesforce pricing engine that calculates membership quotas beside an existing CPQ setup.",
+        "problem": "Quota calculation lived in spreadsheets and could not run safely next to the managed CPQ package.",
+        "approach": "I designed a three-layer pricing model, bulk-safe Apex services, and a batch orchestrator for auditable recalculation.",
+        "outcome": "Pricing can be recalculated across thousands of member divisions without disrupting existing ERP and CPQ flows."
+      }
+    }
+  },
+  "About": {
+    "eyebrow": "About",
+    "title": "A senior engineer for product and operations work",
+    "body": "I have more than ten years of experience building business-critical software. My background includes deep Salesforce engineering and, more recently, full-stack product work across Angular, React, Node.js, cloud infrastructure, and AI-enabled workflows. I work from technical design through delivery, with a focus on systems that stay reliable after launch.",
+    "facts": {
+      "locationLabel": "Based in",
+      "locationValue": "Berlin, Germany",
+      "languagesLabel": "Languages",
+      "languagesValue": "Portuguese, English, German",
+      "focusLabel": "Focus",
+      "focusValue": "Freelance product and integration work"
+    }
+  },
+  "Experience": {
+    "eyebrow": "Experience",
+    "title": "Work experience",
+    "lead": "End-to-end ownership from technical design through delivery, with Salesforce depth and more recent full-stack product work.",
+    "capabilitiesTitle": "What I bring to a project",
+    "relatedWork": "Related case",
+    "capabilities": {
+      "salesforce": {
+        "title": "Salesforce platforms",
+        "body": "Sales Cloud, Service Cloud, Field Service, Experience Cloud, CPQ, Apex, and Lightning Web Components."
+      },
+      "products": {
+        "title": "Full-stack products",
+        "body": "React, Angular, Node.js, and TypeScript applications taken from architecture through production."
+      },
+      "integrations": {
+        "title": "Integrations",
+        "body": "CRM, Kafka, WhatsApp, ERP, and internal systems connected with APIs, events, and maintainable automation."
+      },
+      "ai": {
+        "title": "AI and voice workflows",
+        "body": "Practical OpenAI features, voice agents, n8n pipelines, and human review where the decision matters."
+      },
+      "commerce": {
+        "title": "Commerce systems",
+        "body": "Shopify storefronts, B2B ordering flows, freight logic, and operational tools for sales teams."
+      },
+      "delivery": {
+        "title": "Delivery and operations",
+        "body": "CI/CD with GitHub Actions, GitLab, and Azure, plus the habits that keep a system operable after launch."
+      }
+    },
+    "items": {
+      "nivvos": {
+        "role": "Senior Salesforce Developer",
+        "company": "NIVVOS",
+        "period": "2026 — Present",
+        "summary": "Salesforce engineering for membership and commercial operations, including a custom pricing engine that runs beside an existing CPQ setup.",
+        "highlights": [
+          "Designed a three-layer membership quota pricing model that can sit next to managed CPQ without disrupting ERP flows.",
+          "Built bulk-safe Apex services and a batch orchestrator so pricing can be recalculated across thousands of member divisions."
+        ]
+      },
+      "archive": {
+        "role": "Senior Software Engineer",
+        "company": "Brandenburgisches Landeshauptarchiv",
+        "period": "2026",
+        "summary": "Research tools for a public archive: provenance relationships, fuzzy search, and a document viewer that keeps scans and OCR text together.",
+        "highlights": [
+          "Built a provenance platform with an interactive relationship graph and PostgreSQL fuzzy search for inconsistent historical spellings.",
+          "Delivered a public viewer so visitors can search OCR text and jump to the matching digitized pages."
+        ]
+      },
+      "freelance": {
+        "role": "Senior Software Engineer",
+        "company": "Independent / freelance",
+        "period": "2025 — Present",
+        "summary": "Full-stack product work for health, events, and commerce clients, covering architecture, integrations, and launch.",
+        "highlights": [
+          "Shipped SilverFriend, an AI matchmaking platform with React, Node.js, Bland.ai voice, HubSpot, n8n, and GA4.",
+          "Built a B2B health ordering platform with NestJS on Azure, a React storefront, WhatsApp support, and login-free carts.",
+          "Launched a Shopify store for La Moda Me and an OpenAI workflow that drafts ad creatives, captions, and hashtags."
+        ]
+      },
+      "beyonnex": {
+        "role": "Senior Salesforce Developer",
+        "company": "beyonnex.io",
+        "period": "2024",
+        "summary": "Led integration and automation work while the sales operation was being scaled.",
+        "highlights": [
+          "Delivered Salesforce–Kafka integration and a Sales Cloud MVP.",
+          "Implemented Salesforce CPQ, Conga document generation, and GitLab CI/CD pipelines."
+        ]
+      },
+      "eigensonne": {
+        "role": "Senior Salesforce Developer",
+        "company": "EIGENSONNE",
+        "period": "2022 — 2024",
+        "summary": "Field service, Experience Cloud, and platform engineering for a growing Salesforce org.",
+        "highlights": [
+          "Extended the Field Service app with custom LWC components and overhauled the Experience Cloud design.",
+          "Integrated Salesforce with third-party systems, built GitHub Actions CI/CD, and helped form the developer team."
+        ]
+      },
+      "pamono": {
+        "role": "Senior Salesforce Developer",
+        "company": "Pamono",
+        "period": "2020 — 2022",
+        "summary": "Maintained Salesforce for Finance, Logistics, and Sales, with a focus on automation and e-commerce integration.",
+        "highlights": [
+          "Increased process automation by 30% and connected Salesforce with the e-commerce platform.",
+          "Led a small team and reduced invoice-related issues by 40%."
+        ]
+      },
+      "meta": {
+        "role": "Senior Salesforce Developer",
+        "company": "Meta Consulting · Dell",
+        "period": "2019 — 2020",
+        "summary": "Global Service Cloud delivery for Dell, plus onboarding for new developers.",
+        "highlights": [
+          "Developed global Service Cloud features and improved FinancialForce workflows.",
+          "Led onboarding and training for new developers on the account."
+        ]
+      },
+      "firstdata": {
+        "role": "Salesforce Developer",
+        "company": "First Data",
+        "period": "2018",
+        "summary": "Custom service tools for sales and support operations.",
+        "highlights": [
+          "Built service tools with REST APIs and Visualforce, including PDF price quotes.",
+          "Integrated CTI and chat systems into the Salesforce workspace."
+        ]
+      },
+      "accenture": {
+        "role": "Junior Salesforce Developer",
+        "company": "Accenture · Monsanto, Itaú",
+        "period": "2016 — 2018",
+        "summary": "Early Salesforce delivery for agriculture and banking clients.",
+        "highlights": [
+          "Built web and mobile apps with Lightning components and Apex integrations.",
+          "Worked across agriculture and HR use cases for Monsanto and Itaú."
+        ]
+      }
+    }
+  },
+  "Skills": {
+    "eyebrow": "Skills",
+    "title": "Languages and technical stack",
+    "lead": "The tools and languages I use to design, integrate, and ship production systems.",
+    "languagesTitle": "Languages",
+    "languages": {
+      "portuguese": "Portuguese",
+      "english": "English",
+      "german": "German"
+    },
+    "groups": {
+      "salesforce": "Salesforce",
+      "dev": "Development",
+      "data": "Data",
+      "integrations": "Integrations",
+      "ai": "AI and automation",
+      "commerce": "Commerce",
+      "delivery": "Delivery"
+    }
+  },
+  "Contact": {
+    "eyebrow": "Contact",
+    "title": "Tell me about the project",
+    "lead": "Share the goal, timeline, and any constraints. I reply by email or WhatsApp.",
+    "emailLabel": "Email",
+    "whatsappLabel": "WhatsApp",
+    "linkedinLabel": "LinkedIn",
+    "githubLabel": "GitHub",
+    "name": "Name",
+    "email": "Email",
+    "company": "Company",
+    "message": "Project details",
+    "submit": "Send message",
+    "sending": "Sending…",
+    "success": "Thank you. I will get back to you soon.",
+    "error": "The message could not be sent. Please email or WhatsApp me directly.",
+    "honeypot": "Leave this field empty"
+  },
+  "Footer": {
+    "rights": "All rights reserved."
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "body": "The page you requested does not exist.",
+    "home": "Back to home"
+  }
+}

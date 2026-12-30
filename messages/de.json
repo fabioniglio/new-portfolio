@@ -1,0 +1,287 @@
+{
+  "Metadata": {
+    "title": "Fabio Niglio — Senior Software Engineer",
+    "description": "Freiberuflicher Senior Software Engineer in Berlin. Ich konzipiere und liefere Webplattformen, Integrationen, Salesforce-Systeme und KI-Workflows für Unternehmen, die produktionsreife Software brauchen."
+  },
+  "Nav": {
+    "work": "Projekte",
+    "services": "Leistungen",
+    "about": "Über mich",
+    "experience": "Erfahrung",
+    "skills": "Skills",
+    "contact": "Kontakt",
+    "menu": "Menü öffnen",
+    "close": "Menü schließen",
+    "language": "Sprache",
+    "theme": "Farbschema umschalten"
+  },
+  "Hero": {
+    "eyebrow": "Freelance · Berlin · EN / PT / DE",
+    "title": "Software, die im Produktivbetrieb trägt.",
+    "lead": "Ich bin Fabio Niglio, Senior Software Engineer. Ich helfe Unternehmen, Webplattformen, Backend-Systeme, CRM-Integrationen und KI-Workflows zu konzipieren, zu bauen und auszuliefern.",
+    "primaryCta": "Projekt starten",
+    "secondaryCta": "Ausgewählte Projekte",
+    "availability": "Verfügbar für Freelance-Projekte"
+  },
+  "Services": {
+    "eyebrow": "Leistungen",
+    "title": "Wobei ich unterstützen kann",
+    "lead": "Klarer Umfang, zuverlässige Lieferung und Systeme, die Ihr Team nach dem Launch betreiben kann.",
+    "items": {
+      "products": {
+        "title": "Produktentwicklung",
+        "body": "Full-Stack-Webanwendungen mit React, Angular, Node.js und TypeScript — von der Architektur bis in die Produktion."
+      },
+      "integrations": {
+        "title": "Integrationen und CRM",
+        "body": "Salesforce, HubSpot, WhatsApp und interne Systeme, verbunden über APIs, Events und wartbare Automatisierung."
+      },
+      "ai": {
+        "title": "KI-Workflows",
+        "body": "Praktische KI-Funktionen und Automatisierungen mit OpenAI, Sprache, n8n und menschlicher Prüfung, wo sie zählt."
+      },
+      "commerce": {
+        "title": "Commerce-Plattformen",
+        "body": "Shopify-Stores, B2B-Bestellstrecken und operative Tools für Vertrieb und Fulfillment."
+      }
+    }
+  },
+  "Work": {
+    "eyebrow": "Ausgewählte Projekte",
+    "title": "Aktuelle Kundenprojekte",
+    "lead": "Eine Auswahl an Plattformen, Integrationen und operativen Systemen für Unternehmen und öffentliche Einrichtungen.",
+    "viewCase": "Case ansehen",
+    "back": "Zurück zu den Projekten",
+    "problem": "Herausforderung",
+    "approach": "Vorgehen",
+    "outcome": "Ergebnis",
+    "stack": "Stack",
+    "cases": {
+      "archive-research": {
+        "title": "Provenienzforschung und öffentlicher OCR-Zugang",
+        "client": "Brandenburgisches Landeshauptarchiv",
+        "summary": "Recherchewerkzeuge, mit denen Archivarinnen und Archivare Eigentumsgeschichten rekonstruieren und die Öffentlichkeit digitalisierte Bestände durchsuchen kann.",
+        "problem": "Die Recherche hing von manueller, datensatzweiser Suche ab. Historische Schreibweisen waren uneinheitlich, und digitalisierte Dokumente waren schwer durchsuchbar.",
+        "approach": "Ich habe eine Provenienzplattform mit interaktivem Beziehungsgraphen, Fuzzy-Suche über PostgreSQL und einen öffentlichen Dokumentenviewer gebaut, der Scan und OCR-Text gemeinsam zeigt.",
+        "outcome": "Archivarinnen und Archivare können indirekte Verbindungen über Bestände hinweg verfolgen, und Besucher können OCR-Text durchsuchen und zu Trefferseiten springen."
+      },
+      "health-platform": {
+        "title": "B2B-Bestellplattform im Gesundheitswesen",
+        "client": "DNA via Resolv",
+        "summary": "Backend und Storefront, die dermatologische Praxen mit Distributoren verbinden — inklusive WhatsApp-Unterstützung für Bestellungen.",
+        "problem": "Praxen brauchten einen schnelleren Weg, Produkte zu bestellen, Fracht zu berechnen und Aufträge ohne schweren Login weiterzuleiten.",
+        "approach": "Ich habe das MySQL-Modell und die NestJS-APIs auf Azure entworfen, eine React-Storefront angebunden und CI/CD über mehrere Umgebungen unterstützt.",
+        "outcome": "Praxen können Warenkörbe ohne Login anlegen, die Fracht wird dynamisch berechnet, und Bestellungen gehen automatisch an Distributoren."
+      },
+      "silverfriend": {
+        "title": "KI-Matchmaking für Live-Events",
+        "client": "SilverFriend",
+        "summary": "Eine Full-Stack-Plattform, die Event-Teilnehmende über Formulare und Sprachdialoge zusammenbringt.",
+        "problem": "Das Team brauchte Onboarding, Matching, CRM-Tracking und Sprachinteraktion in einem Produktfluss.",
+        "approach": "Ich habe die React- und Node.js-Anwendung geliefert und Bland.ai-Sprache, HubSpot CRM, n8n-Automatisierungen und GA4-Tracking integriert.",
+        "outcome": "Teilnehmende schließen Onboarding und Matching in einem Ablauf ab, während das Team Engagement und Conversion nachverfolgen kann."
+      },
+      "la-moda-me": {
+        "title": "Shopify-Store und Anzeigenautomatisierung",
+        "client": "La Moda Me",
+        "summary": "Ein Berliner Fashion-Store plus eine Automatisierung, die Anzeigenmotive, Captions und Hashtags entwirft.",
+        "problem": "Die Marke brauchte einen Store, der zur Identität passt, und einen schnelleren Weg, Kampagnenassets zu produzieren.",
+        "approach": "Ich habe Theme, Kollektionen und Checkout in Shopify angepasst und einen Telegram- und n8n-Workflow um die OpenAI-API gebaut.",
+        "outcome": "Der Store ging mit einem klareren Kauferlebnis live, und das Marketingteam verbringt weniger Zeit mit wiederkehrender Anzeigenproduktion."
+      },
+      "membership-pricing": {
+        "title": "Preismotor für Mitgliedsbeiträge",
+        "client": "NIVVOS für ACAP",
+        "summary": "Ein individueller Salesforce-Preismotor, der Mitgliedsbeiträge neben einer bestehenden CPQ-Installation berechnet.",
+        "problem": "Die Beitragsberechnung lag in Tabellen und konnte nicht sicher neben dem Managed-CPQ-Paket laufen.",
+        "approach": "Ich habe ein dreistufiges Preismodell, mengensichere Apex-Services und einen Batch-Orchestrator für nachvollziehbare Neuberechnung entworfen.",
+        "outcome": "Preise können über Tausende Mitgliedsbereiche neu berechnet werden, ohne bestehende ERP- und CPQ-Abläufe zu stören."
+      }
+    }
+  },
+  "About": {
+    "eyebrow": "Über mich",
+    "title": "Senior Engineer für Produkt- und Betriebssoftware",
+    "body": "Ich habe mehr als zehn Jahre Erfahrung mit geschäftskritischer Software. Mein Hintergrund umfasst tiefe Salesforce-Entwicklung und, in jüngerer Zeit, Full-Stack-Produktarbeit mit Angular, React, Node.js, Cloud-Infrastruktur und KI-gestützten Workflows. Ich arbeite vom technischen Design bis zur Auslieferung, mit Fokus auf Systeme, die nach dem Launch zuverlässig bleiben.",
+    "facts": {
+      "locationLabel": "Standort",
+      "locationValue": "Berlin, Deutschland",
+      "languagesLabel": "Sprachen",
+      "languagesValue": "Portugiesisch, Englisch, Deutsch",
+      "focusLabel": "Fokus",
+      "focusValue": "Freelance-Arbeit an Produkten und Integrationen"
+    }
+  },
+  "Experience": {
+    "eyebrow": "Erfahrung",
+    "title": "Berufserfahrung",
+    "lead": "Verantwortung von der technischen Konzeption bis zur Auslieferung, mit Salesforce-Tiefe und jüngerer Full-Stack-Produktarbeit.",
+    "capabilitiesTitle": "Was ich in ein Projekt einbringe",
+    "relatedWork": "Zugehöriger Case",
+    "capabilities": {
+      "salesforce": {
+        "title": "Salesforce-Plattformen",
+        "body": "Sales Cloud, Service Cloud, Field Service, Experience Cloud, CPQ, Apex und Lightning Web Components."
+      },
+      "products": {
+        "title": "Full-Stack-Produkte",
+        "body": "Anwendungen mit React, Angular, Node.js und TypeScript, von der Architektur bis in die Produktion."
+      },
+      "integrations": {
+        "title": "Integrationen",
+        "body": "CRM, Kafka, WhatsApp, ERP und interne Systeme, verbunden über APIs, Events und wartbare Automatisierung."
+      },
+      "ai": {
+        "title": "KI- und Sprach-Workflows",
+        "body": "Praktische OpenAI-Funktionen, Sprachagenten, n8n-Pipelines und menschliche Prüfung, wo die Entscheidung zählt."
+      },
+      "commerce": {
+        "title": "Commerce-Systeme",
+        "body": "Shopify-Stores, B2B-Bestellungen, Frachtlogik und operative Tools für Vertriebsteams."
+      },
+      "delivery": {
+        "title": "Auslieferung und Betrieb",
+        "body": "CI/CD mit GitHub Actions, GitLab und Azure sowie die Gewohnheiten, die ein System nach dem Launch betreibbar halten."
+      }
+    },
+    "items": {
+      "nivvos": {
+        "role": "Senior Salesforce Developer",
+        "company": "NIVVOS",
+        "period": "2026 — heute",
+        "summary": "Salesforce-Entwicklung für Mitglieder- und Vertriebsprozesse, inklusive eines Preismotors neben einer bestehenden CPQ-Installation.",
+        "highlights": [
+          "Ich habe ein dreistufiges Modell für Mitgliedsbeiträge entworfen, das neben Managed CPQ laufen kann, ohne ERP-Abläufe zu stören.",
+          "Mengensichere Apex-Services und ein Batch-Orchestrator ermöglichen die Neuberechnung über Tausende Mitgliedsbereiche."
+        ]
+      },
+      "archive": {
+        "role": "Senior Software Engineer",
+        "company": "Brandenburgisches Landeshauptarchiv",
+        "period": "2026",
+        "summary": "Recherchewerkzeuge für ein öffentliches Archiv: Provenienzbeziehungen, Fuzzy-Suche und ein Viewer, der Scan und OCR-Text gemeinsam zeigt.",
+        "highlights": [
+          "Ich habe eine Provenienzplattform mit interaktivem Beziehungsgraphen und PostgreSQL-Fuzzy-Suche für uneinheitliche historische Schreibweisen gebaut.",
+          "Ein öffentlicher Viewer lässt Besucher OCR-Text durchsuchen und zu den passenden digitalisierten Seiten springen."
+        ]
+      },
+      "freelance": {
+        "role": "Senior Software Engineer",
+        "company": "Selbstständig / Freelance",
+        "period": "2025 — heute",
+        "summary": "Full-Stack-Produktarbeit für Kunden aus Gesundheit, Events und Commerce, von der Architektur über Integrationen bis zum Launch.",
+        "highlights": [
+          "SilverFriend ausgeliefert: eine KI-Matchmaking-Plattform mit React, Node.js, Bland.ai-Sprache, HubSpot, n8n und GA4.",
+          "Eine B2B-Bestellplattform im Gesundheitswesen mit NestJS auf Azure, React-Storefront, WhatsApp und Warenkorb ohne Login gebaut.",
+          "Den Shopify-Store von La Moda Me gelauncht und einen OpenAI-Workflow gebaut, der Anzeigenmotive, Captions und Hashtags entwirft."
+        ]
+      },
+      "beyonnex": {
+        "role": "Senior Salesforce Developer",
+        "company": "beyonnex.io",
+        "period": "2024",
+        "summary": "Integrations- und Automatisierungsarbeit, während der Vertrieb skaliert wurde.",
+        "highlights": [
+          "Salesforce-Kafka-Integration und ein Sales-Cloud-MVP ausgeliefert.",
+          "Salesforce CPQ, Conga-Dokumentenerzeugung und GitLab-CI/CD-Pipelines umgesetzt."
+        ]
+      },
+      "eigensonne": {
+        "role": "Senior Salesforce Developer",
+        "company": "EIGENSONNE",
+        "period": "2022 — 2024",
+        "summary": "Field Service, Experience Cloud und Plattformentwicklung für eine wachsende Salesforce-Org.",
+        "highlights": [
+          "Die Field-Service-App mit eigenen LWC-Komponenten erweitert und das Experience-Cloud-Design überarbeitet.",
+          "Salesforce mit Drittsystemen integriert, CI/CD mit GitHub Actions aufgebaut und beim Aufbau des Entwicklerteams geholfen."
+        ]
+      },
+      "pamono": {
+        "role": "Senior Salesforce Developer",
+        "company": "Pamono",
+        "period": "2020 — 2022",
+        "summary": "Salesforce für Finance, Logistik und Sales betreut, mit Fokus auf Automatisierung und E-Commerce-Anbindung.",
+        "highlights": [
+          "Die Prozessautomatisierung um 30 % erhöht und Salesforce mit der E-Commerce-Plattform verbunden.",
+          "Ein kleines Team geleitet und rechnungsbezogene Probleme um 40 % reduziert."
+        ]
+      },
+      "meta": {
+        "role": "Senior Salesforce Developer",
+        "company": "Meta Consulting · Dell",
+        "period": "2019 — 2020",
+        "summary": "Globale Service-Cloud-Auslieferung für Dell, plus Onboarding neuer Entwickler.",
+        "highlights": [
+          "Globale Service-Cloud-Funktionen entwickelt und FinancialForce-Abläufe verbessert.",
+          "Onboarding und Training neuer Entwickler auf dem Account geleitet."
+        ]
+      },
+      "firstdata": {
+        "role": "Salesforce Developer",
+        "company": "First Data",
+        "period": "2018",
+        "summary": "Individuelle Service-Tools für Vertrieb und Support.",
+        "highlights": [
+          "Service-Tools mit REST-APIs und Visualforce gebaut, inklusive PDF-Preisangeboten.",
+          "CTI- und Chat-Systeme in den Salesforce-Arbeitsplatz integriert."
+        ]
+      },
+      "accenture": {
+        "role": "Junior Salesforce Developer",
+        "company": "Accenture · Monsanto, Itaú",
+        "period": "2016 — 2018",
+        "summary": "Frühe Salesforce-Auslieferung für Kunden aus Landwirtschaft und Banking.",
+        "highlights": [
+          "Web- und Mobile-Apps mit Lightning-Komponenten und Apex-Integrationen gebaut.",
+          "An Landwirtschafts- und HR-Anwendungen für Monsanto und Itaú mitgearbeitet."
+        ]
+      }
+    }
+  },
+  "Skills": {
+    "eyebrow": "Skills",
+    "title": "Sprachen und technischer Stack",
+    "lead": "Die Werkzeuge und Sprachen, mit denen ich Produktionssysteme konzipiere, integriere und ausliefere.",
+    "languagesTitle": "Sprachen",
+    "languages": {
+      "portuguese": "Portugiesisch",
+      "english": "Englisch",
+      "german": "Deutsch"
+    },
+    "groups": {
+      "salesforce": "Salesforce",
+      "dev": "Entwicklung",
+      "data": "Daten",
+      "integrations": "Integrationen",
+      "ai": "KI und Automatisierung",
+      "commerce": "Commerce",
+      "delivery": "Auslieferung"
+    }
+  },
+  "Contact": {
+    "eyebrow": "Kontakt",
+    "title": "Erzählen Sie mir vom Projekt",
+    "lead": "Teilen Sie Ziel, Zeitrahmen und Rahmenbedingungen. Ich antworte per E-Mail oder WhatsApp.",
+    "emailLabel": "E-Mail",
+    "whatsappLabel": "WhatsApp",
+    "linkedinLabel": "LinkedIn",
+    "githubLabel": "GitHub",
+    "name": "Name",
+    "email": "E-Mail",
+    "company": "Unternehmen",
+    "message": "Projektdetails",
+    "submit": "Nachricht senden",
+    "sending": "Wird gesendet…",
+    "success": "Danke. Ich melde mich in Kürze.",
+    "error": "Die Nachricht konnte nicht gesendet werden. Schreiben Sie mir bitte direkt per E-Mail oder WhatsApp.",
+    "honeypot": "Dieses Feld leer lassen"
+  },
+  "Footer": {
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "NotFound": {
+    "title": "Seite nicht gefunden",
+    "body": "Die angeforderte Seite existiert nicht.",
+    "home": "Zur Startseite"
+  }
+}
