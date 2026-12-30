@@ -16,6 +16,10 @@ export function HashScroll() {
   const pathname = usePathname();
 
   useEffect(() => {
+    document.documentElement.classList.add("js");
+  }, []);
+
+  useEffect(() => {
     scrollToHash();
   }, [pathname]);
 
